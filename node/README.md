@@ -10,22 +10,22 @@ catch many mistakes during development, making code easier to maintain, especial
 projects. TypeScript is typically compiled to JavaScript, which can then run in Node.js or in the
 browser.
 
-## TypeScript Tooling
-
-- [biome](https://github.com/biomejs/biome) - A fast code formatter and linter, written in Rust.
-- [lefthook](https://lefthook.dev/intro.html) - A Git hooks manager.
-
-## Debug npm config
+## Npm Configuration
 
 The [npm configuration](https://docs.npmjs.com/cli/v8/using-npm/config) file is usually located at
 `~/.npmrc`.
 
-```bash
-npm config list
+## Npm Commands
+
+```text
+Debug npm config                  npm config list
+Print all npm dependencies        npm list --depth=3 >> result.txt
+Build npm package (dry run)       npm pack --dry-run
+Build npm package                 npm pack
+Publish npm package               npm publish
 ```
 
-## Print all npm dependencies
+## TypeScript Tooling
 
-```bash
-npm list --depth=3 >> result.txt
-```
+- [biome](https://github.com/biomejs/biome) - A fast code formatter and linter, written in Rust.
+- [lefthook](https://lefthook.dev/intro.html) - A Git hooks manager.
