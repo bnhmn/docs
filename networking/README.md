@@ -2,6 +2,15 @@
 
 Networks connect computers so they can reliably exchange data.
 
+## Networking Commands
+
+```text
+Connectivity test using ping                  ping -c 4 10.127.0.3
+Connectivity test using TCP                   timeout 2 bash -c '</dev/tcp/10.127.0.3/5432' && echo "✅" || echo "❌"
+DNS lookup (IP for domain)                    nslookup example.com
+DNS lookup (CNAME, MX, NS, TXT, SOA record)   nslookup -type=MX example.com
+```
+
 ## Internet routing basics
 
 The [Internet](https://en.wikipedia.org/wiki/Internet) is not a single network in itself, but rather
