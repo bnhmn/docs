@@ -24,6 +24,8 @@ Optional:
 - [Rectangle](https://rectangleapp.com/) (Snap windows to the left, right, etc.)
 - [Bruno](https://www.usebruno.com/) (HTTP client, Postman alternative)
 - [Typewhisper](https://github.com/TypeWhisper/typewhisper-mac) (local speech to text)
+- [Hex](https://anoma.ly/hex/) (local speech to text)
+- [Amphetamine](https://apps.apple.com/de/app/amphetamine/id937984704) (Prevent the MacBook from going into sleep mode)
 - [KeepingYouAwake](https://keepingyouawake.app/) (Prevent the MacBook from going into sleep mode)
 - [serviceman](https://webinstall.dev/serviceman/) (systemd, launchd manager)
 - [Karabiner-Elements](https://karabiner-elements.pqrs.org/) (keyboard customizer)
