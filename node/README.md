@@ -12,13 +12,15 @@ browser.
 
 ## Npm Configuration
 
-The [npm configuration](https://docs.npmjs.com/cli/v8/using-npm/config) file is usually located at
+The [npm configuration](https://docs.npmjs.com/cli/using-npm/config) file is usually located at
 `~/.npmrc`.
 
 ## Npm Commands
 
 ```text
 Debug npm config                  npm config list
+Show package info                 npm view "react@latest"
+Debug network/TLS issues          npm view "react@latest" --registry="https://example.com/repository/npm/" --loglevel=http --timing
 Print all npm dependencies        npm list --depth=3 >> result.txt
 Build npm package (dry run)       npm pack --dry-run
 Build npm package                 npm pack
