@@ -9,6 +9,7 @@ Connectivity test using ping                  ping -c 4 10.127.0.3
 Connectivity test using TCP                   timeout 2 bash -c '</dev/tcp/10.127.0.3/5432' && echo "✅" || echo "❌"
 DNS lookup (IP for domain)                    nslookup example.com
 DNS lookup (CNAME, MX, NS, TXT, SOA record)   nslookup -type=MX example.com
+DNS lookup (using macOS resolver)             dscacheutil -q host -a name example.com
 ```
 
 ## Internet routing basics
